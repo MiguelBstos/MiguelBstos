@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Larissa Kich
+# Miguel Bastos
 
 **`Desenvolvedor FullStack`**
 
